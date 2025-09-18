@@ -1,0 +1,18 @@
+{
+  "manifest_version": 2,
+  "name": "De-level",
+  "version": "1.0",
+
+  "description": "Obscures instances of \"leveling\".",
+
+  "icons": {
+    "48": "icons/neg_1_48.png"
+  },
+
+  "content_scripts": [
+    {
+      "matches": ["*://*.youtube.com/watch*"],
+      "js": ["de_level.js"]
+    }
+  ]
+}
